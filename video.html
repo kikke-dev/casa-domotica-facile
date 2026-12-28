@@ -34,7 +34,13 @@ footer{background:var(--c);border-top:1px solid var(--l);color:var(--u);font-siz
   <section class="box" id="tapo-l530e">
     <h2>Tapo L530E — Lampadina smart Wi-Fi E27</h2>
     <p>Video ufficiale TP-Link Italia (0:46): panoramica di luce calda/fredda, colori e controllo da app.</p>
-<div class="vid"><iframe width="806" height="454" src="https://www.youtube.com/embed/EtOE-D_nWls?rel=0" title="💡 Non è solo una lampadina. È Tapo: luce smart, vita più bella. ✨" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="vid">
+      <div id="yt-tapo-l530e"></div>
+      <div id="end-tapo-l530e" style="display:none;position:absolute;inset:0;background:#0b534d;color:#fff;flex-direction:column;gap:.75rem;align-items:center;justify-content:center;padding:1rem;text-align:center">
+        <button type="button" onclick="history.length>1?history.back():location.href='/'" style="background:#fff;color:#0b534d;border:0;border-radius:8px;padding:.7rem 1.2rem;font-weight:700;cursor:pointer">← Torna ai prodotti</button>
+        <button type="button" id="replay-tapo-l530e" style="background:transparent;color:#d1fae5;border:1px solid #d1fae5;border-radius:8px;padding:.5rem 1rem;font-weight:600;cursor:pointer">↻ Riguarda il video</button>
+      </div>
+    </div>
         <p style="margin:.85rem 0 0"><button type="button" onclick="history.length>1?history.back():location.href='/'" style="background:#e6f4f2;color:#0b534d;border:1px solid #0f766e;border-radius:8px;padding:.65rem 1.1rem;font-weight:700;cursor:pointer">← Torna ai prodotti</button></p>
 
   </section>
@@ -42,6 +48,25 @@ footer{background:var(--c);border-top:1px solid var(--l);color:var(--u);font-siz
 <footer>
   <div class="w">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</div>
 </footer>
+<script>var s=document.createElement("script");s.src="https://www."+"youtube.com"+"/iframe_api";document.head.appendChild(s);</script>
+<script>
+var pL530;
+function onYouTubeIframeAPIReady(){
+  pL530=new YT.Player("yt-tapo-l530e",{
+    videoId:"EtOE-D_nWls",
+    playerVars:{rel:0},
+    events:{onStateChange:function(e){
+      if(e.data===YT.PlayerState.ENDED)document.getElementById("end-tapo-l530e").style.display="flex";
+    }}
+  });
+}
+document.getElementById("replay-tapo-l530e").onclick=function(){
+  document.getElementById("end-tapo-l530e").style.display="none";
+  pL530.seekTo(0);
+  pL530.playVideo();
+};
+</script>
+  
 </body>
 </html>
 
