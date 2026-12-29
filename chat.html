@@ -87,12 +87,11 @@
     });
   </script>
 
-</section>
-  <nav aria-label="Navigazione pagina" style="position:fixed; right:16px; bottom:16px; display:flex; gap:8px; z-index:999;">
-  <a href="index.html" style="padding:8px 12px; background:#1f2937; color:#fff; text-decoration:none; border-radius:6px; font-family:sans-serif; font-size:14px;">&larr; Indietro</a>
-  <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="padding:8px 12px; background:#1f2937; color:#fff; border:none; border-radius:6px; font-family:sans-serif; font-size:14px; cursor:pointer;">&uarr; Su</button>
-  <button type="button" onclick="window.scrollTo({top: document.documentElement.scrollHeight, behavior: 'smooth'})" style="padding:8px 12px; background:#1f2937; color:#fff; border:none; border-radius:6px; font-family:sans-serif; font-size:14px; cursor:pointer;">&darr; Giù</button>
-</nav>
+<a href="index.html" style="position:fixed; left:16px; bottom:16px; padding:9px 16px; background:#0f5c54; color:#fff; text-decoration:none; border-radius:999px; font-family:sans-serif; font-size:14px; font-weight:600; box-shadow:0 3px 8px rgba(0,0,0,0.22); z-index:999;">Indietro</a>
+<div aria-label="Scorrimento pagina" style="position:fixed; right:16px; bottom:16px; display:flex; flex-direction:column; gap:8px; z-index:999;">
+  <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="padding:9px 16px; background:#0f5c54; color:#fff; border:none; border-radius:999px; font-family:sans-serif; font-size:14px; font-weight:600; box-shadow:0 3px 8px rgba(0,0,0,0.22); cursor:pointer;">Su</button>
+  <button type="button" onclick="window.scrollTo({top: document.documentElement.scrollHeight, behavior: 'smooth'})" style="padding:9px 16px; background:#0f5c54; color:#fff; border:none; border-radius:999px; font-family:sans-serif; font-size:14px; font-weight:600; box-shadow:0 3px 8px rgba(0,0,0,0.22); cursor:pointer;">Giù</button>
+</div>
 
 </body>
 </html>
