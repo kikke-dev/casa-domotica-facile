@@ -72,13 +72,21 @@
     <li>Spegne la lampada del comodino in automatico dopo 15 minuti</li>
   </ul>
      <h3>Lista della spesa essenziale</h3>
-  <ul>
-    <li>1 <a href="https://www.amazon.it/smart-speaker-echo-dot/s?k=smart+speaker+echo+dot" target="_blank" rel="noopener noreferrer">smart speaker compatibile con Amazon Alexa o Google Home</a> (e preferibilmente con supporto Matter)</li>
-    <li>2 <a href="https://www.amazon.it/presa-smart-16a-schuko/s?k=presa+smart+16a+schuko" target="_blank" rel="noopener noreferrer">prese smart Wi-Fi da 16 A (fino a 3840 W) con misura dei consumi</a> e spina bipasso o Schuko adatta alle prese di casa</li>
-    <li>2 <a href="https://www.amazon.it/lampadina-smart-e27/s?k=lampadina+smart+e27" target="_blank" rel="noopener noreferrer">lampadine LED smart Wi-Fi a 2,4 GHz</a> con attacco giusto (di solito E27 o E14) e luce bianca regolabile o RGB</li>
-    <li>1 <a href="https://www.amazon.it/sensore-porta-zigbee/s?k=sensore+porta+zigbee" target="_blank" rel="noopener noreferrer">sensore a batteria per porta o movimento</a> (facoltativo, da aggiungere in un secondo momento)</li>
-    <li>1 <a href="https://www.amazon.it/sensore-movimento-zigbee/s?k=sensore+movimento+zigbee" target="_blank" rel="noopener noreferrer">hub Zigbee</a> (solo se scegli sensori o lampadine Zigbee invece del Wi-Fi)</li>
+   <ul id="lista-spesa-affiliata">
+    <li>1 <a data-q="smart+speaker+echo+dot" target="_blank" rel="nofollow sponsored noopener noreferrer">smart speaker compatibile con Amazon Alexa o Google Home</a> (e preferibilmente con supporto Matter)</li>
+    <li>2 <a data-q="presa+smart+16a+schuko" target="_blank" rel="nofollow sponsored noopener noreferrer">prese smart Wi-Fi da 16 A (fino a 3840 W) con misura dei consumi</a> e spina bipasso o Schuko adatta alle prese di casa</li>
+    <li>2 <a data-q="lampadina+smart+e27" target="_blank" rel="nofollow sponsored noopener noreferrer">lampadine LED smart Wi-Fi a 2,4 GHz</a> con attacco giusto (di solito E27 o E14) e luce bianca regolabile o RGB</li>
+    <li>1 <a data-q="sensore+porta+zigbee" target="_blank" rel="nofollow sponsored noopener noreferrer">sensore a batteria per porta o movimento</a> (facoltativo, da aggiungere in un secondo momento)</li>
+    <li>1 <a data-q="hub+zigbee+smart+home" target="_blank" rel="nofollow sponsored noopener noreferrer">hub Zigbee</a> (solo se scegli sensori o lampadine Zigbee invece del Wi-Fi)</li>
   </ul>
+  <p><small>In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</small></p>
+  <script>
+    const tag = "casadomoticaf-21";
+    document.querySelectorAll("#lista-spesa-affiliata a[data-q]").forEach(a => {
+      a.href = "https://" + "www.amazon.it/s?k=" + a.dataset.q + "&tag=" + tag;
+    });
+  </script>
+
 </section>
 </body>
 </html>
