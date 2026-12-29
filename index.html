@@ -5,7 +5,7 @@
        <a href="#prese" style="color:#fff; text-decoration:none; padding:10px 0;">Prese smart</a>
     <a href="#luci" style="color:#fff; text-decoration:none; padding:10px 0;">Luci e relè</a>
     <a href="#sensori" style="color:#fff; text-decoration:none; padding:10px 0;">Sensori</a>
-    <a href="#clima" style="color:#fff; text-decoration:none; padding:10px 0;">Clima e TV</a>
+    <script>(()=>{const M={'#prese':'Prese','#luci':'Luci','#sensori':'Sensori','#clima':'Clima e TV'};const norm=s=>(s||'').replace(/\s+/g,' ').trim().toLowerCase();const findCat=k=>{const nk=norm(k);return [...document.querySelectorAll('button,a,div,section,article,h1,h2,h3,h4,strong,span,p')].find(e=>{const t=norm(e.textContent);return (t===nk||t.startsWith(nk+' '))&&e.children.length<=3;});};const go=()=>{const k=M[location.hash];if(!k)return;let t=findCat(k);if(!t){const back=[...document.querySelectorAll('button,a')].find(e=>norm(e.textContent).includes('indietro')||norm(e.textContent).includes('categorie'));if(back)back.click();setTimeout(()=>{const t2=findCat(k);if(t2){t2.click();t2.scrollIntoView({behavior:'smooth',block:'start'});}},60);return;}t.click();t.scrollIntoView({behavior:'smooth',block:'start'});};window.addEventListener('hashchange',go);window.addEventListener('load',go);})();</script>
     <script>(()=>{const M={'#prese':'Prese','#luci':'Luci','#sensori':'Sensori','#clima':'Clima e TV'};const go=()=>{const k=M[location.hash];if(!k)return;const t=[...document.querySelectorAll('h1,h2,h3,h4,strong,div,p,span,button,a')].find(e=>e.children.length===0&&e.textContent.trim()===k);if(t){t.click();t.scrollIntoView({behavior:'smooth',block:'start'});}};window.addEventListener('hashchange',go);window.addEventListener('load',go);})();</script>
 
 
