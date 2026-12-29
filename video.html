@@ -44,6 +44,19 @@ footer{background:var(--c);border-top:1px solid var(--l);color:var(--u);font-siz
         <p style="margin:.85rem 0 0"><button type="button" onclick="history.length>1?history.back():location.href='/'" style="background:#e6f4f2;color:#0b534d;border:1px solid #0f766e;border-radius:8px;padding:.65rem 1.1rem;font-weight:700;cursor:pointer">← Torna ai prodotti</button></p>
 
   </section>
+   <section class="box" id="Shelly 1PM Mini Gen3 — Relè smart Wi-Fi">
+  <h2>Shelly 1PM Mini Gen3 — Relè smart Wi-Fi</h2>
+  <p>Video ufficiale Shelly (0:52): guida rapida all'installazione di Shelly 1PM Mini Gen3.</p>
+    <div class="vid">
+      <div id="yt-Shelly 1PM Mini Gen3 — Relè smart Wi-Fi"></div>
+      <div id="end-Shelly 1PM Mini Gen3 — Relè smart Wi-Fi" style="display:none;position:absolute;inset:0;background:#0b534d;color:#fff;flex-direction:column;gap:.75rem;align-items:center;justify-content:center;padding:1rem;text-align:center">
+        <button type="button" onclick="history.length>1?history.back():location.href='/'" style="background:#fff;color:#0b534d;border:0;border-radius:8px;padding:.7rem 1.2rem;font-weight:700;cursor:pointer">← Torna ai prodotti</button>
+        <button type="button" id="replay-Shelly 1PM Mini Gen3 — Relè smart Wi-Fi" style="background:transparent;color:#d1fae5;border:1px solid #d1fae5;border-radius:8px;padding:.5rem 1rem;font-weight:600;cursor:pointer">↻ Riguarda il video</button>
+      </div>
+       </div>
+        <p style="margin:.85rem 0 0"><button type="button" onclick="history.length>1?history.back():location.href='/'" style="background:#e6f4f2;color:#0b534d;border:1px solid #0f766e;border-radius:8px;padding:.65rem 1.1rem;font-weight:700;cursor:pointer">← Torna ai prodotti</button></p>
+
+  </section>
 </main>
 <footer>
   <div class="w">In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.</div>
@@ -58,13 +71,25 @@ function onYouTubeIframeAPIReady(){
     events:{onStateChange:function(e){
       if(e.data===YT.PlayerState.ENDED)document.getElementById("end-tapo-l530e").style.display="flex";
     }}
+  });  pShelly=new YT.Player("yt-shelly-1pm-mini-gen3",{
+    videoId:"93AX0zvPrLM",
+    playerVars:{rel:0},
+    events:{onStateChange:function(e){
+      if(e.data===YT.PlayerState.ENDED)document.getElementById("end-shelly-1pm-mini-gen3").style.display="flex";
+    }}
   });
+
 }
 document.getElementById("replay-tapo-l530e").onclick=function(){
   document.getElementById("end-tapo-l530e").style.display="none";
   pL530.seekTo(0);
   pL530.playVideo();
+};document.getElementById("replay-shelly-1pm-mini-gen3").onclick=function(){
+  document.getElementById("end-shelly-1pm-mini-gen3").style.display="none";
+  pShelly.seekTo(0);
+  pShelly.playVideo();
 };
+
 </script>
   
 </body>
