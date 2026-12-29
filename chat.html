@@ -10,6 +10,24 @@
     pre{white-space:pre-wrap;word-wrap:break-word;background:#f4f6f6;padding:1rem;border-radius:8px;font-family:inherit}
     a{color:#0b534d;font-weight:600}
   </style>
+  <style>
+  body {
+    margin: 0 auto;
+    padding: 24px 16px 88px;
+    background:
+      linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+      url("hero.png") center / cover fixed no-repeat;
+  }
+  section {
+    max-width: 820px;
+    margin: 16px auto;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  }
+</style>
+
 </head>
 <body>
   <p><a href="index.html">← Torna alla home</a></p>
@@ -86,7 +104,7 @@
       a.href = "https://" + "www.amazon.it/s?k=" + a.dataset.q + "&tag=" + tag;
     });
   </script>
-
+</section>
 <a href="index.html" style="position:fixed; left:16px; bottom:16px; padding:9px 16px; background:#0f5c54; color:#fff; text-decoration:none; border-radius:999px; font-family:sans-serif; font-size:14px; font-weight:600; box-shadow:0 3px 8px rgba(0,0,0,0.22); z-index:999;">Indietro</a>
 <div aria-label="Scorrimento pagina" style="position:fixed; right:16px; bottom:16px; display:flex; flex-direction:column; gap:8px; z-index:999;">
   <button type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="padding:9px 16px; background:#0f5c54; color:#fff; border:none; border-radius:999px; font-family:sans-serif; font-size:14px; font-weight:600; box-shadow:0 3px 8px rgba(0,0,0,0.22); cursor:pointer;">Su</button>
